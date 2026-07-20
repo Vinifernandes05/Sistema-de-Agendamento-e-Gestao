@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+*.log
+npm-debug.log*
+pids
+*.pid
+*.seed
+*.pid.lock
+.vscode/
+.DS_Store
+coverage/
